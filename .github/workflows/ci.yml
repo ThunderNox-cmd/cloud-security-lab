@@ -52,14 +52,14 @@ jobs:
           opa test policies/opa/ -v
           python scripts/validation/validate_policies.py
       - name: Trivy secret scan (failing gate)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.28.0
         with:
           scan-type: fs
           scan-ref: .
           scanners: secret
           exit-code: "1"
       - name: Trivy IaC config scan (informational)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.28.0
         with:
           scan-type: config
           scan-ref: terraform/
