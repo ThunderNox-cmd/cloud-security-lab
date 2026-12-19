@@ -1,0 +1,40 @@
+{
+  "events_scanned": 8,
+  "alerts": [
+    {
+      "severity": "High",
+      "rule": "IAM Policy Modification",
+      "event_name": "PutUserPolicy",
+      "timestamp": "2026-12-19T09:05:00Z",
+      "detail": "Actor 'temp_admin' executed 'PutUserPolicy' on 'arn:aws:iam::000000000000:user/dev_user'."
+    },
+    {
+      "severity": "High",
+      "rule": "Storage Permission Changed",
+      "event_name": "PutBucketAcl",
+      "timestamp": "2026-12-19T09:06:00Z",
+      "detail": "Actor 'temp_admin' executed 'PutBucketAcl' on 'sandbox-artifacts'."
+    },
+    {
+      "severity": "Medium",
+      "rule": "Network Security Rule Modified",
+      "event_name": "AuthorizeSecurityGroupIngress",
+      "timestamp": "2026-12-19T09:07:00Z",
+      "detail": "Actor 'temp_admin' executed 'AuthorizeSecurityGroupIngress' on 'sg-0000demo'."
+    },
+    {
+      "severity": "Critical",
+      "rule": "Audit Logging Disabled",
+      "event_name": "StopLogging",
+      "timestamp": "2026-12-19T09:08:00Z",
+      "detail": "Actor 'temp_admin' executed 'StopLogging' on 'cloud-sec-lab-trail'."
+    },
+    {
+      "severity": "Medium",
+      "rule": "Repeated Failed Cloud Logins",
+      "event_name": "ConsoleLogin",
+      "timestamp": "aggregated",
+      "detail": "3 failed logins for 'dev_user' from '198.51.100.10' (threshold 3)."
+    }
+  ]
+}

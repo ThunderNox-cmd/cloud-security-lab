@@ -1,0 +1,32 @@
+{
+  "dataset_type": "synthetic_offline_fixture",
+  "provider": "aws",
+  "account_alias": "sandbox-demo-aws",
+  "iam": {
+    "mfa_enforced": false,
+    "wildcard_admin_policies": 2,
+    "unused_identities": 3
+  },
+  "storage": {
+    "block_public_access": false,
+    "encryption_enabled": false,
+    "https_only": false,
+    "versioning_enabled": false
+  },
+  "network": {
+    "open_ssh_to_internet": true,
+    "flow_logs_enabled": false
+  },
+  "logging": {
+    "cloudtrail_enabled": false,
+    "log_file_validation": false,
+    "monitoring_alerts_enabled": false
+  },
+  "secrets": {
+    "managed_secrets_service": false,
+    "plaintext_env_secrets_found": true
+  },
+  "backup": {
+    "backup_policy_enabled": false
+  }
+}

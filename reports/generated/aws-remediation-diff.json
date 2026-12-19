@@ -1,0 +1,113 @@
+{
+  "before_count": 15,
+  "after_count": 0,
+  "resolved": [
+    {
+      "id": "CLD-BKP-01",
+      "severity": "Medium",
+      "area": "Backup",
+      "detail": "Automated backup policy is not enabled.",
+      "cis": "NIST CSF PR.DS"
+    },
+    {
+      "id": "CLD-IAM-01",
+      "severity": "High",
+      "area": "IAM",
+      "detail": "MFA is not enforced for privileged/human identities.",
+      "cis": "CIS IAM"
+    },
+    {
+      "id": "CLD-IAM-02",
+      "severity": "High",
+      "area": "IAM",
+      "detail": "2 wildcard administrator policy(ies) found.",
+      "cis": "CIS IAM"
+    },
+    {
+      "id": "CLD-IAM-03",
+      "severity": "Medium",
+      "area": "IAM",
+      "detail": "3 unused identity(ies) remain active.",
+      "cis": "CIS IAM"
+    },
+    {
+      "id": "CLD-LOG-01",
+      "severity": "High",
+      "area": "Logging",
+      "detail": "Multi-region AWS CloudTrail is disabled.",
+      "cis": "CIS Logging"
+    },
+    {
+      "id": "CLD-LOG-02",
+      "severity": "Medium",
+      "area": "Logging",
+      "detail": "CloudTrail log file validation is disabled.",
+      "cis": "CIS Logging"
+    },
+    {
+      "id": "CLD-LOG-03",
+      "severity": "Medium",
+      "area": "Monitoring",
+      "detail": "Security alerting/monitoring rules are disabled.",
+      "cis": "CIS Monitoring"
+    },
+    {
+      "id": "CLD-NET-01",
+      "severity": "High",
+      "area": "Network",
+      "detail": "SSH (22/tcp) is exposed to the internet.",
+      "cis": "CIS Networking"
+    },
+    {
+      "id": "CLD-NET-02",
+      "severity": "Low",
+      "area": "Network",
+      "detail": "Network flow logging is disabled.",
+      "cis": "CIS Networking"
+    },
+    {
+      "id": "CLD-SEC-01",
+      "severity": "High",
+      "area": "Secrets",
+      "detail": "Plaintext secrets detected in configuration/env.",
+      "cis": "CIS Security"
+    },
+    {
+      "id": "CLD-SEC-02",
+      "severity": "Medium",
+      "area": "Secrets",
+      "detail": "Managed secrets service (Secrets Manager / Key Vault) is not enabled.",
+      "cis": "CIS Security"
+    },
+    {
+      "id": "CLD-STG-01",
+      "severity": "Critical",
+      "area": "Storage",
+      "detail": "Public storage access block is disabled.",
+      "cis": "CIS Storage"
+    },
+    {
+      "id": "CLD-STG-02",
+      "severity": "High",
+      "area": "Storage",
+      "detail": "Storage encryption at rest is disabled.",
+      "cis": "CIS Storage"
+    },
+    {
+      "id": "CLD-STG-03",
+      "severity": "Medium",
+      "area": "Storage",
+      "detail": "HTTPS-only / TLS transport enforcement is disabled.",
+      "cis": "CIS Storage"
+    },
+    {
+      "id": "CLD-STG-04",
+      "severity": "Low",
+      "area": "Storage",
+      "detail": "Object versioning is disabled.",
+      "cis": "CIS Storage"
+    }
+  ],
+  "remaining": [],
+  "regressions": []
+}

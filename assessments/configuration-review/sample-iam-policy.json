@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "SyntheticOverlyBroadAdmin",
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "SyntheticBroadS3Delete",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:DeleteBucket"],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ScopedReadOnlyLogs",
+      "Effect": "Allow",
+      "Action": ["logs:DescribeLogGroups"],
+      "Resource": "arn:aws:logs:us-east-1:000000000000:log-group:/cloud-sec-lab/*"
+    }
+  ]
+}

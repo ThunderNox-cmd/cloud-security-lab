@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cloud Security Assessment Report</title>
+  <style>
+    @page { size: A4; margin: 18mm 16mm; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1f2937; line-height: 1.5; max-width: 880px; margin: 0 auto; padding: 20px; font-size: 13px; }
+    header { border-bottom: 3px solid #0f766e; padding-bottom: 10px; margin-bottom: 18px; }
+    h1 { margin: 0; color: #0f766e; font-size: 22px; }
+    h2 { font-size: 14.5px; color: #0f766e; border-bottom: 1px solid #d1d5db; padding-bottom: 3px; margin-top: 18px; page-break-after: avoid; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 12px; }
+    th, td { border: 1px solid #d1d5db; padding: 6px 8px; text-align: left; }
+    th { background: #f1f5f9; }
+    pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 11.5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cloud Security Assessment Report</h1>
+    <p><strong>Account / Sandbox:</strong> [Name] &nbsp;|&nbsp; <strong>Author:</strong> [Your Full Name] &nbsp;|&nbsp; <strong>Date:</strong> [YYYY-MM-DD]</p>
+  </header>
+  <h2>1. Executive Summary</h2><p>[Plain-language summary of posture and top risk.]</p>
+  <h2>2. Assessment Scope</h2><p>[In-scope accounts, regions, subscriptions, exclusions.]</p>
+  <h2>3. Authorization</h2><p>[Written approval and read-only role reference.]</p>
+  <h2>4. Cloud Environment Overview</h2><p>[Provider, services, IAM model, IaC setup.]</p>
+  <h2>5. Architecture Diagram</h2><p>[Insert diagram from architecture/README.md.]</p>
+  <h2>6. Assessment Methodology</h2><p>[Config export, audit script, IAM analyzer, OPA, event review.]</p>
+  <h2>7. Tools Used</h2><p>[Only tools actually executed; distinguish CI-only scanners.]</p>
+  <h2>8. Findings Summary</h2><table><tr><th>ID</th><th>Area</th><th>Severity</th><th>Status</th></tr><tr><td>CLD-STG-01</td><td>Storage</td><td>Critical</td><td>Open / Synthetic</td></tr></table>
+  <h2>9. Risk Classification</h2><p>[Likelihood x impact justification.]</p>
+  <h2>10. Technical Findings</h2><p>[Expected vs observed config, root cause, fix.]</p>
+  <h2>11. Sanitized Evidence</h2><pre>[Redacted JSON/CLI excerpt — zero keys or account IDs.]</pre>
+  <h2>12. Business Impact</h2><p>[Data exposure, privilege escalation, cost impact.]</p>
+  <h2>13. Remediation Recommendations</h2><p>[Prioritized Terraform and IAM fixes.]</p>
+  <h2>14. Configuration Improvements</h2><p>[Before-vs-after diff summary.]</p>
+  <h2>15. Retesting Results</h2><p>[Retest date and verified status.]</p>
+  <h2>16. Compliance Mapping</h2><p>[CIS AWS/Azure, NIST CSF 2.0, MITRE ATT&amp;CK Cloud, CSA CCM.]</p>
+  <h2>17. Limitations</h2><p>[Offline synthetic fixtures vs live cloud caveats.]</p>
+  <h2>18. Conclusion</h2><p>[Closing summary and next step.]</p>
+  <h2>19. References</h2><p>[Official CIS, NIST, MITRE, AWS, Microsoft, OWASP URLs.]</p>
+</body>
+</html>

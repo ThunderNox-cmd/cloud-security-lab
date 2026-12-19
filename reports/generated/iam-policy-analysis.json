@@ -1,0 +1,19 @@
+{
+  "issues": [
+    {
+      "sid": "SyntheticOverlyBroadAdmin",
+      "severity": "Critical",
+      "issue": "Full wildcard admin access (Action='*', Resource='*')."
+    },
+    {
+      "sid": "SyntheticBroadS3Delete",
+      "severity": "Medium",
+      "issue": "Broad resource scope (Resource='*') for actions: s3:GetObject, s3:DeleteBucket."
+    },
+    {
+      "sid": "SyntheticBroadS3Delete",
+      "severity": "High",
+      "issue": "Destructive/privileged action(s) on '*': s3:DeleteBucket."
+    }
+  ]
+}

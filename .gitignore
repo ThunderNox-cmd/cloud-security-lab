@@ -1,0 +1,46 @@
+# Terraform state, caches, and sensitive vars (NEVER COMMIT)
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan
+plan.out
+*.tfvars.json
+*.tfbackend
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf
+override.tf.json
+
+# Cloud credentials & secrets
+.env
+.env.*
+!.env.example
+.aws/
+.azure/
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*credentials*
+*secret*
+
+# Python & tests
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Raw exports & temp files
+raw-exports/
+*.sqlite
+*.db
+*.pcap
+*.pcapng
+tmp/
+*.log
+.DS_Store
+Thumbs.db

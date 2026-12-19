@@ -1,0 +1,5 @@
+azure_location       = "centralindia"
+project_name         = "cloud-sec-lab"
+environment          = "sandbox"
+storage_account_name = "replacewithunique1234"
+key_vault_name       = "replace-with-unique-kv"

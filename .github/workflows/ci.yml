@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  python-and-fixtures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run pytest
+        run: pytest -v
+      - name: Validate JSON fixtures and basic HCL balance
+        run: bash scripts/validation/validate_fixtures.sh
+      - name: Check relative documentation links
+        run: python scripts/validation/check_links.py
+
+  terraform-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.x"
+      - name: Terraform fmt check
+        run: terraform fmt -check -recursive terraform/
+      - name: Terraform validate (AWS & Azure, backend=false)
+        run: |
+          terraform -chdir=terraform/aws init -backend=false
+          terraform -chdir=terraform/aws validate
+          terraform -chdir=terraform/azure init -backend=false
+          terraform -chdir=terraform/azure validate
+
+  policy-and-iac-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install OPA 1.9.0
+        uses: open-policy-agent/setup-opa@v2
+        with:
+          version: 1.9.0
+      - name: Check and test Rego policies
+        run: |
+          opa check policies/opa/
+          opa test policies/opa/ -v
+          python scripts/validation/validate_policies.py
+      - name: Trivy secret scan (failing gate)
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          scanners: secret
+          exit-code: "1"
+      - name: Trivy IaC config scan (informational)
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: config
+          scan-ref: terraform/
+          scanners: misconfig
+          exit-code: "0"

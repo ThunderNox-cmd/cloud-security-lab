@@ -1,0 +1,92 @@
+{
+  "before_count": 12,
+  "after_count": 0,
+  "resolved": [
+    {
+      "id": "CLD-BKP-01",
+      "severity": "Medium",
+      "area": "Backup",
+      "detail": "Automated backup policy is not enabled.",
+      "cis": "NIST CSF PR.DS"
+    },
+    {
+      "id": "CLD-IAM-01",
+      "severity": "High",
+      "area": "IAM",
+      "detail": "MFA is not enforced for privileged/human identities.",
+      "cis": "CIS IAM"
+    },
+    {
+      "id": "CLD-IAM-02",
+      "severity": "High",
+      "area": "IAM",
+      "detail": "1 wildcard administrator policy(ies) found.",
+      "cis": "CIS IAM"
+    },
+    {
+      "id": "CLD-IAM-03",
+      "severity": "Medium",
+      "area": "IAM",
+      "detail": "2 unused identity(ies) remain active.",
+      "cis": "CIS IAM"
+    },
+    {
+      "id": "CLD-LOG-01",
+      "severity": "High",
+      "area": "Logging",
+      "detail": "Azure Activity Log export is disabled.",
+      "cis": "CIS Monitoring"
+    },
+    {
+      "id": "CLD-LOG-03",
+      "severity": "Medium",
+      "area": "Monitoring",
+      "detail": "Security alerting/monitoring rules are disabled.",
+      "cis": "CIS Monitoring"
+    },
+    {
+      "id": "CLD-NET-01",
+      "severity": "High",
+      "area": "Network",
+      "detail": "SSH (22/tcp) is exposed to the internet.",
+      "cis": "CIS Networking"
+    },
+    {
+      "id": "CLD-NET-02",
+      "severity": "Low",
+      "area": "Network",
+      "detail": "Network flow logging is disabled.",
+      "cis": "CIS Networking"
+    },
+    {
+      "id": "CLD-SEC-03",
+      "severity": "Medium",
+      "area": "Secrets",
+      "detail": "Azure Key Vault purge protection is disabled.",
+      "cis": "CIS Security"
+    },
+    {
+      "id": "CLD-STG-01",
+      "severity": "Critical",
+      "area": "Storage",
+      "detail": "Public storage access block is disabled.",
+      "cis": "CIS Storage"
+    },
+    {
+      "id": "CLD-STG-03",
+      "severity": "Medium",
+      "area": "Storage",
+      "detail": "HTTPS-only / TLS transport enforcement is disabled.",
+      "cis": "CIS Storage"
+    },
+    {
+      "id": "CLD-STG-04",
+      "severity": "Low",
+      "area": "Storage",
+      "detail": "Object versioning is disabled.",
+      "cis": "CIS Storage"
+    }
+  ],
+  "remaining": [],
+  "regressions": []
+}

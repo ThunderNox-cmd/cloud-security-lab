@@ -1,0 +1,13 @@
+{
+  "dataset_type": "synthetic_offline_fixture",
+  "events": [
+    {"timestamp": "2026-12-19T09:00:00Z", "event_name": "ConsoleLogin", "result": "Failure", "actor": "dev_user", "source_ip": "198.51.100.10"},
+    {"timestamp": "2026-12-19T09:00:10Z", "event_name": "ConsoleLogin", "result": "Failure", "actor": "dev_user", "source_ip": "198.51.100.10"},
+    {"timestamp": "2026-12-19T09:00:20Z", "event_name": "ConsoleLogin", "result": "Failure", "actor": "dev_user", "source_ip": "198.51.100.10"},
+    {"timestamp": "2026-12-19T09:05:00Z", "event_name": "PutUserPolicy", "result": "Success", "actor": "temp_admin", "resource": "arn:aws:iam::000000000000:user/dev_user"},
+    {"timestamp": "2026-12-19T09:06:00Z", "event_name": "PutBucketAcl", "result": "Success", "actor": "temp_admin", "resource": "sandbox-artifacts"},
+    {"timestamp": "2026-12-19T09:07:00Z", "event_name": "AuthorizeSecurityGroupIngress", "result": "Success", "actor": "temp_admin", "resource": "sg-0000demo"},
+    {"timestamp": "2026-12-19T09:08:00Z", "event_name": "StopLogging", "result": "Success", "actor": "temp_admin", "resource": "cloud-sec-lab-trail"},
+    {"timestamp": "2026-12-19T09:10:00Z", "event_name": "DescribeInstances", "result": "Success", "actor": "readonly_auditor", "resource": "ec2"}
+  ]
+}

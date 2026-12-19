@@ -1,0 +1,32 @@
+{
+  "dataset_type": "synthetic_offline_fixture",
+  "provider": "azure",
+  "account_alias": "sandbox-demo-azure",
+  "iam": {
+    "mfa_enforced": false,
+    "wildcard_admin_policies": 1,
+    "unused_identities": 2
+  },
+  "storage": {
+    "block_public_access": false,
+    "encryption_enabled": true,
+    "https_only": false,
+    "versioning_enabled": false
+  },
+  "network": {
+    "open_ssh_to_internet": true,
+    "flow_logs_enabled": false
+  },
+  "logging": {
+    "activity_log_enabled": false,
+    "monitoring_alerts_enabled": false
+  },
+  "secrets": {
+    "managed_secrets_service": true,
+    "purge_protection_enabled": false,
+    "plaintext_env_secrets_found": false
+  },
+  "backup": {
+    "backup_policy_enabled": false
+  }
+}
