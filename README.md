@@ -129,7 +129,7 @@ OPA 1.9.0 syntax and 7 policy tests pass locally. Terraform 1.9.8 `fmt -check`, 
 ## Limitations and Roadmap
 
 - Terraform provider validation and OPA fixture checks are offline. No live AWS or Azure deployment has been verified.
-- Trivy configuration findings are informational in CI; Python, Terraform, OPA, and secret checks are failing gates. Checkov is not configured.
+- [Trivy configuration findings](documentation/iac-scan-notes.md) are informational in CI; Python, Terraform, OPA, and secret checks are failing gates. Checkov is not configured.
 - Next steps: verify optional deployment and cleanup in a dedicated approved sandbox, then add sanitized live evidence and read-only collectors. Budget notifications do not stop charges.
 
 ---
