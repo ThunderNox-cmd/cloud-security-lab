@@ -1,4 +1,6 @@
 # cloud-security-lab
+> [Portfolio guide](PORTFOLIO_GUIDE.md): a short path to the implementation, evidence and limitations.
+
 
 A practical, offline-first cloud security engineering repository covering **AWS** (primary Terraform implementation), **Azure** (equivalent IaC & assessment fixtures), **policy-as-code (OPA/Rego)**, **Python & Bash auditing utilities**, **synthetic cloud event detection**, **compliance mapping**, and **19-section security reporting templates**.
 
